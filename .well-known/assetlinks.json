@@ -1,0 +1,4 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": { "namespace": "android_app", "package_name": "io.github.rolledbytwo.eteris", "sha256_cert_fingerprints": ["52:23:41:64:11:1E:6F:81:91:30:EB:BE:AA:34:03:6A:1E:1E:FE:75:E0:40:2B:51:FB:7B:D1:E4:A6:52:B9:46"] }
+}]

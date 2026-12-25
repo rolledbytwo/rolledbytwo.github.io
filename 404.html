@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Eteris</title>
+<meta name="robots" content="noindex">
+<script>
+// Any spelling of /eteris/ keeps the rest of its address, everything else goes to the start of Eteris.
+// An address already under /Eteris/ stays here, so this can never go round in circles.
+if (!location.pathname.startsWith("/Eteris/")) {
+  const rest = /^\/eteris\/(.*)$/i.exec(location.pathname);
+  location.replace("/Eteris/" + (rest ? rest[1] : "") + location.search + location.hash);
+}
+</script>
+<style>body{margin:0;background:#f1f1ed;color:#181815;font:700 20px sans-serif}a{display:block;padding:24px;color:inherit}@media(prefers-color-scheme:dark){body{background:#181815;color:#f1f1ed}}</style>
+</head>
+<body><a href="/Eteris/">Eteris</a></body>
+</html>
