@@ -1,7 +1,7 @@
 # rolledbytwo.github.io
 
-The main address of rolledbytwo. For now it leads to [Eteris](https://rolledbytwo.github.io/Eteris/).
+The live website of [Eteris](https://rolledbytwo.github.io/Eteris/), a free online radio. Only the finished files are here.
 
-- `index.html` sends the main address to Eteris.
-- `404.html` does the same for wrong addresses, and corrects the spelling of `/eteris/`.
-- `.well-known/assetlinks.json` tells Android that the Eteris app and the site belong together.
+Eteris is © 2026 Rolled by Two. All rights reserved: see [COPYRIGHT.txt](COPYRIGHT.txt).
+
+Something wrong, or a question? [Write an issue](https://github.com/rolledbytwo/rolledbytwo.github.io/issues).

@@ -1,0 +1,11 @@
+© 2026 Rolled by Two. All rights reserved.
+
+The code, design, texts, pictures and the sign of Eteris may not be copied, changed, published
+or used in another product without written permission. They are public only so that browsers can show the site.
+
+Parts made by others keep their own licences:
+- Anybody and Roboto Flex, typefaces: SIL Open Font License 1.1, https://openfontlicense.org
+- hls.js, © Dailymotion: Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
+- uqr, © Project Nayuki and Anthony Fu: MIT License, https://opensource.org/license/mit
+Names and streams of radio stations belong to the stations.
+The list of world stations comes from Radio Browser, https://www.radio-browser.info
