@@ -6,13 +6,13 @@
 <title>Eteris</title>
 <meta name="robots" content="noindex">
 <script>
-// Any spelling of /eteris/ keeps the rest of its address, everything else goes to the start of Eteris.
-// A station whose page is gone is looked for by its name. The start itself is never sent on, so this cannot go round in circles.
-const rest = /^\/eteris\/(.*)$/i.exec(location.pathname), here = location.pathname.startsWith("/Eteris/"), name = rest && /^([a-z0-9-]{2,60})\/?$/.exec(rest[1]);
-if (!here) location.replace("/Eteris/" + (rest ? rest[1] : "") + location.search + location.hash);
-else if (rest[1]) location.replace("/Eteris/" + location.search + (location.hash || (name ? "#~" + name[1] : "")));
+// Everything leads to the one page of Eteris. A station whose page is gone is looked for by its name.
+// The old spelling stays with itself, as older apps show nothing outside of it. The start itself is never sent on, so this cannot go round in circles.
+const rest = /^\/eteris\/(.*)$/i.exec(location.pathname), home = location.pathname.startsWith("/Eteris/") ? "/Eteris/" : "/eteris/", right = location.pathname.startsWith(home), name = rest && /^([a-z0-9-]{2,60})\/?$/.exec(rest[1]);
+if (!right) location.replace(home + (rest ? rest[1] : "") + location.search + location.hash);
+else if (rest[1]) location.replace(home + location.search + (location.hash || (name ? "#~" + name[1] : "")));
 </script>
 <style>body{margin:0;background:#f1f1ed;color:#181815;font:700 20px sans-serif}a{display:block;padding:24px;color:inherit}@media(prefers-color-scheme:dark){body{background:#181815;color:#f1f1ed}}</style>
 </head>
-<body><a href="/Eteris/">Eteris</a></body>
+<body><a href="/eteris/">Eteris</a></body>
 </html>
