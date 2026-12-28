@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/app.CmQ05bxy.js","_astro/tongue.DYYr1W64.js","_astro/sums.CP1clvb_.js"])))=>i.map(i=>d[i]);
+import{c as e,i as t,s as n}from"./tongue.DYYr1W64.js";Promise.all([t,n]).then(()=>e(()=>import(`./app.CmQ05bxy.js`),__vite__mapDeps([0,1,2])));
