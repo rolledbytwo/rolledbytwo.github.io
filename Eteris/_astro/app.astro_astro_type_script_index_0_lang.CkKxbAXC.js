@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/get.BqVTlSX5.js","_astro/sums.CC1vN6vx.js","_astro/tongue.3qJMttec.js"])))=>i.map(i=>d[i]);
-import{c as e,i as t}from"./tongue.3qJMttec.js";t.then(()=>e(()=>import(`./get.BqVTlSX5.js`),__vite__mapDeps([0,1,2])));
