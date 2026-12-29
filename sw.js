@@ -20,7 +20,7 @@ addEventListener('activate', (e) => e.waitUntil((async () => { for (const k of a
 addEventListener('fetch', (e) => {
   const u = new URL(e.request.url);
   if (e.request.method !== 'GET' || u.origin !== location.origin || !u.href.startsWith(registration.scope) || /\.apk$|\/fresh\.txt$/.test(u.pathname)) return;
-  const save = async (res) => { if (res.redirected && e.request.mode === 'navigate' && new URL(res.url).origin === NEW) return moving(); if (res.redirected) return Response.redirect(res.url); if (res.ok) (await caches.open(BOX)).put(e.request, res.clone()); return res; };
+  const save = async (res) => { if (res.redirected && location.origin !== NEW && e.request.mode === 'navigate' && new URL(res.url).origin === NEW) return moving(); if (res.redirected) return Response.redirect(res.url); if (res.ok) (await caches.open(BOX)).put(e.request, res.clone()); return res; };
   e.respondWith(u.pathname.includes('/_astro/')
     ? caches.match(e.request).then((hit) => hit ?? fetch(e.request).then(save))
     : fetch(e.request.url, { cache: 'no-cache' }).then(save).catch(async () => (await caches.match(e.request, { ignoreSearch: true })) ?? (e.request.mode === 'navigate' ? Response.redirect(registration.scope) : Response.error())));
